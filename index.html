@@ -241,6 +241,7 @@ html[data-theme="terminal"] #themeToggle:hover{background:#58E6D9;border-color:#
     <a href="#v5-honors">Honors and Awards</a>
     <a href="#v5-edu">Educations</a>
     <a href="#v5-intern">Internships</a>
+    <a href="#v5-teach">Teaching</a>
     <a href="#v5-interests">Interests</a>
   </nav>
 </aside>
@@ -392,6 +393,11 @@ html[data-theme="terminal"] #themeToggle:hover{background:#58E6D9;border-color:#
   <div class="v5-kv"><span class="dt">2024.07 - 2024.10</span><span>Tencent, Beijing, China</span></div>
 </section>
 
+<section id="v5-teach">
+  <h2 class="v5-h2"><span class="emj">🧑‍🏫</span>Teaching</h2>
+  <div class="v5-kv"><span class="dt">2026–2027 Fall Semester</span><span>Teaching Assistant of <b>Big Data Intelligence</b>, Tsinghua University</span></div>
+</section>
+
 <section id="v5-interests">
   <h2 class="v5-h2"><span class="emj">🎃</span>Interests</h2>
   <p>⚽️ Football</p>
@@ -438,7 +444,8 @@ html[data-theme="terminal"] #themeToggle:hover{background:#58E6D9;border-color:#
     <a href="#v3-honors"><b>06</b>Honors</a>
     <a href="#v3-edu"><b>07</b>Educations</a>
     <a href="#v3-intern"><b>08</b>Internships</a>
-    <a href="#v3-interests"><b>09</b>Interests</a>
+    <a href="#v3-teach"><b>09</b>Teaching</a>
+    <a href="#v3-interests"><b>10</b>Interests</a>
   </nav>
 </header>
 
@@ -621,6 +628,16 @@ html[data-theme="terminal"] #themeToggle:hover{background:#58E6D9;border-color:#
   </div>
 </section>
 
+<section id="v3-teach">
+  <div class="v3-card">
+    <div class="v3-card-hd"><span class="v3-dot r"></span><span class="v3-dot y"></span><span class="v3-dot g"></span>
+      <span class="ttl">cat teaching.lst</span><span class="cmd">1 entry</span></div>
+    <div class="v3-card-bd">
+      <div class="v3-kv"><span class="dt">2026–2027 Fall Semester</span>Teaching Assistant of <b>Big Data Intelligence</b>, Tsinghua University</div>
+    </div>
+  </div>
+</section>
+
 <section id="v3-interests">
   <div class="v3-card">
     <div class="v3-card-hd"><span class="v3-dot r"></span><span class="v3-dot y"></span><span class="v3-dot g"></span>
@@ -692,7 +709,7 @@ html[data-theme="terminal"] #themeToggle:hover{background:#58E6D9;border-color:#
   if(document.documentElement.getAttribute('data-theme')==='terminal') startType();
 
   /* V5 侧栏 scrollspy */
-  var ids=['v5-about','v5-news','v5-pubs','v5-patent','v5-contrib','v5-honors','v5-edu','v5-intern','v5-interests'];
+  var ids=['v5-about','v5-news','v5-pubs','v5-patent','v5-contrib','v5-honors','v5-edu','v5-intern','v5-teach','v5-interests'];
   var links={};
   document.querySelectorAll('.v5-nav a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
   var els=ids.map(function(i){return document.getElementById(i)}).filter(Boolean);
